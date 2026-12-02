@@ -115,4 +115,4 @@ Each service uses `.env` files (not committed). Copy from `.env.example` in each
 
 ## License
 
-Private / Proprietary — EduBlitz DevOps Project
+Private / Proprietary — Karan Bhoi DevOps Project
